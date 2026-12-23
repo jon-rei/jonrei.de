@@ -25,7 +25,7 @@ jobs:
       - name: Build site with Hugo
         run: hugo --minify
       - name: rsync deployments
-        uses: burnett01/rsync-deployments@v9
+        uses: burnett01/rsync-deployments@v10
         with:
           switches: -avzr --delete
           path: /public/
