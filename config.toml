@@ -2,7 +2,7 @@
 baseurl = "https://jonrei.de"
 title = "jonrei"
 theme = "hugo-coder"
-languagecode = "en"
+locale = "en"
 defaultcontentlanguage = "en"
 
 [pagination]
